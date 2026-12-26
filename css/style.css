@@ -1,3 +1,7 @@
+html {
+  overflow-x: hidden;
+}
+
 body {
   text-align: center;
   padding: 1rem;
@@ -8,6 +12,10 @@ h1 {
   margin:50vh 0 50vh;
   /* 上下合計100vhの余白があるから初期状態では画像はスクロールしないとみえない。 */
   /* vh はviewport heightの頭文字 */
+  font-size: 6vw;
+  /* vw はviewport widthの頭文字 */
+  /* ↓↓地方上級公務員女子↓↓は、全部で１３文字 */
+  /* １３文字×６％＝７８％　残りは左右の余白 */
 }
 img {
   max-width: 100%;
