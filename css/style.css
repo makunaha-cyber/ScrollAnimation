@@ -1,0 +1,14 @@
+body {
+  text-align: center;
+  padding: 1rem;
+  overflow-x: hidden;
+  font-size: 2rem;
+}
+h1 {
+  margin:50vh 0 50vh;
+  /* 上下合計100vhの余白があるから初期状態では画像はスクロールしないとみえない。 */
+  /* vh はviewport heightの頭文字 */
+}
+img {
+  max-width: 100%;
+}
