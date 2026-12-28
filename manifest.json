@@ -2,7 +2,7 @@
   "name": "スクロールアニメーション",
   "short_name": "ScrollAnime",
   "background_color": "#ffffff",
-  "theme_color": "#6b2338",
+  "theme_color": "#b3202a",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
