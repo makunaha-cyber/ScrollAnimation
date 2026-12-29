@@ -9,8 +9,8 @@ body {
   font-size: 2rem;
 }
 h1 {
-  margin:50vh 0 50vh;
-  /* 上下合計100vhの余白があるから初期状態では画像はスクロールしないとみえない。 */
+  margin:50vh 0 0vh;
+  /* 上50vhの余白、下50vhの余白を矢印で、それがあるから初期状態では画像はスクロールしないとみえない。 */
   /* vh はviewport heightの頭文字 */
   font-size: 6vw;
   /* vw はviewport widthの頭文字 */
@@ -19,4 +19,13 @@ h1 {
 }
 img {
   max-width: 100%;
+}
+
+.BOX {
+  position: relative;
+  margin: 0 auto 50vh;
+  width: 132px;
+  height: 246px;
+  scale: 0.5;
+  transform-origin: top;
 }
